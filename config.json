@@ -1,0 +1,12 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "docker",
+  "upstream": {
+    "repository": "trinodb/github-actions",
+    "synced_tag": null,
+    "synced_commit": "a313c4a4e634c06880e8366b49f9702c36dca9a1",
+    "archived": false
+  }
+}
